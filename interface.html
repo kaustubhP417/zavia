@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Leave Application Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #007BFF;
+      border: none;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>College Leave Application Portal</h2>
+    <p>Submit your leave request below</p>
+    <form action="submit_leave.php" method="post">
+      <label for="app_id">Application ID</label>
+      <input type="text" id="app_id" name="app_id" required>
+
+      <label for="student_name">Student Name</label>
+      <input type="text" id="student_name" name="student_name" required>
+
+      <label for="from_date">From Date</label>
+      <input type="date" id="from_date" name="from_date" required>
+
+      <label for="to_date">To Date</label>
+      <input type="date" id="to_date" name="to_date" required>
+
+      <label for="reason">Reason</label>
+      <textarea id="reason" name="reason" required></textarea>
+       <div class="mb-3">
+          <label for="document" class="form-label">Upload Document (optional)</label>
+          <input class="form-control" type="file" id="document">
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+      </form>
+    </div>
+
+      <button type="submit">Submit Leave</button>
+    </form>
+  </div>
+</body>
+</html>
